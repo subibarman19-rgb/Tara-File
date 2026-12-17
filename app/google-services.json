@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "221522404940",
+    "project_id": "tara-file",
+    "storage_bucket": "tara-file.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:221522404940:android:433ec58b96d7e6e39176e9",
+        "android_client_info": {
+          "package_name": "com.tarafile.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChhG0B08gyY7wohOjgR0UPXinF06D9_Xw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
